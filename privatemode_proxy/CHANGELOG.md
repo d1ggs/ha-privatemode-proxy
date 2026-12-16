@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.68.0
+
+- Privatemode proxy [v1.68.0](https://github.com/edgelesssys/privatemode-public/releases/tag/v1.68.0).
+
 ## 1.67.0
 
 - Privatemode proxy [v1.67.0](https://github.com/edgelesssys/privatemode-public/releases/tag/v1.67.0).
